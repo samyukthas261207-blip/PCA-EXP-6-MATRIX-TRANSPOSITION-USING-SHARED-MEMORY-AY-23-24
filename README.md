@@ -1,9 +1,9 @@
 # PCA-EXP-6-MATRIX-TRANSPOSITION-USING-SHARED-MEMORY-AY-23-24
 <h3>AIM:</h3>
 <h3>NAME: SAMYUKTHA S</h3>
-<h3>REG.NO: 212225040363</h3>
-<h3>EX. NO: 6</h3>
-<h3>DATE: 30-11-2026 </h3>
+<h3>REGISTER NO: 212225040363</h3>
+<h3>EX.NO: 6</h3>
+<h3>DATE: 30.11.26</h3>
 <h1> <align=center> MATRIX TRANSPOSITION USING SHARED MEMORY </h3>
   Implement Matrix transposition using GPU Shared memory.</h3>
 
@@ -59,14 +59,13 @@ Google Colab with NVCC Compiler
 15. Reset the device
 
 16. End of Algorithm
-
 ## PROGRAM:
-```
+~~~
 !pip install git+https://github.com/andreinechaev/nvcc4jupyter.git
 %load_ext nvcc4jupyter
-```
-```
 %%writefile mattranpose.cu
+~~~
+~~~
 #include <stdio.h>
 #include <cuda_runtime.h>
 #include <cuda.h>
@@ -405,17 +404,22 @@ CHECK(cudaMemset(d_C, 0, nBytes));
     CHECK(cudaDeviceReset());
     return EXIT_SUCCESS;
 }
-```
-```
+~~~
+~~~
 !nvcc -arch=sm_75 mattranpose.cu -o mattran
 !nvprof ./mattran
 !nvprof --print-gpu-trace ./mattran
-```
+~~~
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-09-04 104612.png>)
-![alt text](<Screenshot 2026-09-04 104634.png>)
-![alt text](<Screenshot 2026-09-04 104703.png>)
-![alt text](<Screenshot 2026-09-04 104723.png>)
+<img width="1721" height="312" alt="image" src="https://github.com/user-attachments/assets/a96e6f21-17c4-4b74-846c-e8018e80f5a8" />
+<img width="1718" height="682" alt="image" src="https://github.com/user-attachments/assets/257d6288-b984-427c-aa5e-363b593238d1" />
+<img width="1741" height="342" alt="image" src="https://github.com/user-attachments/assets/d4c50b02-e919-478e-99ea-205c725e3736" />
+<img width="1725" height="687" alt="image" src="https://github.com/user-attachments/assets/69ef3c6a-6f60-461a-bf9e-87e5ed5ad36e" />
+
+
+
+
+
 ## RESULT:
-Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as 0.003139 sec .
+Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as 0.003445 and 0.003384 seconds.
