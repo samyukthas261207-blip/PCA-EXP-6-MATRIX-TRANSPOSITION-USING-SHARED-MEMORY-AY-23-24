@@ -5,7 +5,7 @@
 <h3>EX.NO: 6</h3>
 <h3>DATE: 30.11.26</h3>
 <h1> <align=center> MATRIX TRANSPOSITION USING SHARED MEMORY </h3>
-  Implement Matrix transposition using GPU Shared memory.</h3>
+  Implement Matrix transposition using GPU Shared memory</h3>
 
 ## AIM:
 To perform Matrix Multiplication using Transposition using shared memory.
